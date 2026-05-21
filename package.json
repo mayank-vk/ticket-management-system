@@ -1,0 +1,21 @@
+{
+  "name": "vertex-ticket-system",
+  "version": "1.0.0",
+  "description": "Full-stack ticket management MVP for the Vertex assignment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "tickets",
+    "sqlite",
+    "full-stack",
+    "assignment"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  }
+}
